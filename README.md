@@ -16,6 +16,6 @@ I am a **B.Tech Information Technology graduate** from Hyderabad with hands-on a
 * **EY-Microsoft AI Skills Passport** – EY and Microsoft
 
 ### 📫 Connect With Me
-* **LinkedIn:** https://linkedin.com
+* **LinkedIn:** https://linkedin.com/in/akshaya-kandivada-ba8853267
 * **Email:** akshayakandiwada@gmail.com
 
