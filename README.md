@@ -1,4 +1,4 @@
-# Hi, I'm Akshaya Kandiwada 👋
+# Hi, I'm Akshaya Kandivada 👋
 
 I am a **B.Tech Information Technology graduate (2026)** specializing in **Python, Natural Language Processing (NLP), and Machine Learning**. Certified in the **EY–Microsoft AI Skills Passport**, I am actively seeking **entry-level Junior AI Engineer or Generative AI Developer roles** where I can build scalable, data-driven AI solutions.
 
