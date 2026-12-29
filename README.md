@@ -9,13 +9,13 @@
 ### 🚀 Featured Projects
 
 #### 1. [Gemini + ChromaDB RAG Document Q&A](https://github.com)
-🔗 **[View Repository](https://github.com)** | 📓 **[View Notebook (`rag_document_qa.ipynb`)](https://github.com)**
+🔗 **[View Repository](https://github.com)** | 📓 **[View Notebook (rag_document_qa.ipynb)](https://github.com)**
 
 *An end-to-end Retrieval-Augmented Generation (RAG) pipeline for grounded document and PDF question answering.*
 * **What I Built:** Indexed custom knowledge bases and multi-page uploaded PDFs into **ChromaDB** collections using **PyPDF**, retrieving top semantic matches to generate strictly grounded, hallucination-free answers via the **Google GenAI SDK (`gemini-3.5-flash-lite`)**.
 * **Tech Stack:** `Python` · `Google Gemini API` · `ChromaDB` · `PyPDF` · `Google Colab`
 
-#### 2. [AI Job Description & Interview Prep Copilot](https://github.com)
+• #### 2. [AI Job Description & Interview Prep Copilot](https://github.com)
 🔗 **[View Repository](https://github.com)**
 
 *A Generative AI career prep application that turns job descriptions into tailored technical mock interviews.*
