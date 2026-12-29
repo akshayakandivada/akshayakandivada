@@ -10,7 +10,7 @@
 ### 🚀 Featured Projects
 
 #### 1. [Gemini + ChromaDB RAG Document Q&A](https://github.com/akshayakandivada/gemini-chromadb-rag-qa)
-🔗 **[View Repository](https://github.com/akshayakandivada/gemini-chromadb-rag-qa)** | 📓 **[View Notebook (`rag_document_qa.ipynb`)](https://github.com/akshayakandivada/gemini-chromadb-rag-qa/blob/main/rag_document_qa.ipynb)**
+🔗 **[View Repository](https://github.com/akshayakandivada/gemini-chromadb-rag-qa)** | 📓 **[View Notebook (`Gemini_PDF_RAG_Assistant.ipynb`)](https://github.com/akshayakandivada//akshayakandivada/gemini-chromadb-rag-qa/blob/main/Gemini_PDF_RAG_Assistant.ipynb
 
 *An end-to-end Retrieval-Augmented Generation (RAG) pipeline for grounded document and PDF question answering.*
 * **What I Built:** Indexed custom knowledge bases and multi-page uploaded PDFs into **ChromaDB** collections using **PyPDF**, retrieving top semantic matches to generate strictly grounded, hallucination-free answers via the **Google GenAI SDK (`gemini-3.5-flash-lite`)**.
