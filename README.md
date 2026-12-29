@@ -3,8 +3,7 @@
 🎓 **B.Tech Information Technology (2026)** | 📍 Hyderabad, India  
 💡 Aspiring **AI/ML, Generative AI & Data Analytics** professional passionate about building practical LLM applications, RAG pipelines, and data-driven solutions.
 
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![GitHub](https://shields.io)](https://github.com)
+🔗 **[LinkedIn](https://linkedin.com)** | 💻 **[GitHub](https://github.com)**
 
 ---
 
@@ -23,7 +22,6 @@
 *A Generative AI career prep application that turns job descriptions into tailored technical mock interviews.*
 * **What I Built:** Built an interactive **Streamlit** web app powered by **Google Gemini API** and **Pydantic** structured JSON schemas to extract core role requirements, generate targeted interview questions, and evaluate candidate answers with actionable gap feedback.
 * **Tech Stack:** `Python` · `Google Gemini API` · `Streamlit` · `Pydantic` · `NLP`
-
 ---
 
 ### 📂 Additional Academic & Domain Projects
