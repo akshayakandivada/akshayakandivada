@@ -4,7 +4,9 @@
 💡 Aspiring **AI/ML, Generative AI & Data Analytics** professional passionate about building practical LLM applications, RAG pipelines, and data-driven solutions.
 
 🔗 **[LinkedIn](https://linkedin.com)** | 💻 **[GitHub](https://github.com)**
-
+(/akshayakandivada/gemini-chromadb-rag-qa)
+(/akshayakandivada/gemini-chromadb-rag-qa)
+(/akshayakandivada/gemini-chromadb-rag-qa/blob/main/rag_document_qa.ipynb)
 ---
 
 ### 🚀 Featured Projects
