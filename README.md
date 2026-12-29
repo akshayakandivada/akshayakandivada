@@ -26,11 +26,10 @@
 * **Tech Stack:** `Python` · `Google Gemini API` · `Streamlit` · `Pydantic` · `NLP`
 
 ---
-
 ### 📂 Additional Academic & Domain Projects
 
-* **Restaurant Reviews Sentiment Analysis (NLP & Machine Learning):** Built an end-to-end text classification pipeline in Python (`Pandas`, `NLTK`, `TF-IDF`, `Scikit-learn`) to preprocess, evaluate, and categorize 1,000+ customer reviews into positive and negative sentiments, complete with EDA visualizations in `Matplotlib` and `Seaborn`.
-* **Land Registration System Using Blockchain:** Prototyped a decentralized property record management system using `Solidity` and `Python (Web3.py)` to prevent title tampering, enforce inspector verification, and automate secure ownership transfers.
+* **[Restaurant Reviews Sentiment Analysis (NLP & Machine Learning)](https://github.com):** Built an end-to-end text classification pipeline in Python (`Pandas`, `NLTK`, `TF-IDF`, `Scikit-learn`) to preprocess, evaluate, and categorize 1,000+ customer reviews into positive and negative sentiments, complete with EDA visualizations in `Matplotlib` and `Seaborn`.
+* **[Land Registration System Using Blockchain](https://github.com):** Prototyped a decentralized property record management system using `Solidity` and `Python (Web3.py)` to prevent title tampering, enforce inspector verification, and automate secure ownership transfers.
 
 ---
 
