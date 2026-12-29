@@ -10,15 +10,16 @@
 ### 🚀 Featured Projects
 
 #### 1. [Gemini + ChromaDB RAG Document Q&A](https://github.com/akshayakandivada/gemini-chromadb-rag-qa)
-🔗 **[View Repository](https://github.com/akshayakandivada/gemini-chromadb-rag-qa)** | 📓 **[View Notebook (`Gemini_PDF_RAG_Assistant.ipynb`)](https://github.com/akshayakandivada//akshayakandivada/gemini-chromadb-rag-qa/blob/main/Gemini_PDF_RAG_Assistant.ipynb
+🔗 **[View Repository](https://github.com/akshayakandivada/gemini-chromadb-rag-qa)** | 📓 **[View Notebook (`Gemini_PDF_RAG_Assistant.ipynb`)](https://github.com/akshayakandivada/gemini-chromadb-rag-qa/blob/main/Gemini_PDF_RAG_Assistant.ipynb)**
 
 *An end-to-end Retrieval-Augmented Generation (RAG) pipeline for grounded document and PDF question answering.*
 * **What I Built:** Indexed custom knowledge bases and multi-page uploaded PDFs into **ChromaDB** collections using **PyPDF**, retrieving top semantic matches to generate strictly grounded, hallucination-free answers via the **Google GenAI SDK (`gemini-3.5-flash-lite`)**.
 * **Tech Stack:** `Python` · `Google Gemini API` · `ChromaDB` · `PyPDF` · `Google Colab`
 
-#### 2. [AI Job Description & Interview Prep Copilot](https://github.com)
-🔗 **[View Repository](https://github.com1. /akshayakandivada/ai-interview-prep-copilot)**
-
+#### 2. [AI Job Description & Interview Prep Copilot](https://github.com• /akshayakandivada/ai-interview-prep-copilot
+)
+🔗 **[View Repository](https://github.com• /akshayakandivada/ai-interview-prep-copilot
+)**
 
 *A Generative AI career prep application that turns job descriptions into tailored technical mock interviews.*
 * **What I Built:** Built an interactive **Streamlit** web app powered by **Google Gemini API** and **Pydantic** structured JSON schemas to extract core role requirements, generate targeted interview questions, and evaluate candidate answers with actionable gap feedback.
@@ -48,13 +49,4 @@
   * Completed practical tasks in recognizing AI opportunities, working smarter with AI tools, verifying AI-generated outputs for accuracy, and delivering workplace-ready results.
 * **AI Skills Passport** — *EY & Microsoft*
   * Built foundational skills in Artificial Intelligence, Generative AI workflows, prompt engineering, and responsible AI adoption.
-
-
-
-
-
-
-
-
-
 
